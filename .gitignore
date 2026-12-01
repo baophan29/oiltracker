@@ -1,0 +1,5 @@
+.venv/
+oil.db
+.streamlit/secrets.toml
+__pycache__/
+.DS_Store
